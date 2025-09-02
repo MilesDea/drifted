@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eef6d9caf349fdb4a9833e2c451d6f51, type: 3}
+  m_Name: SeaUrchin1
+  m_EditorClassIdentifier: 
+  dialogueLines:
+  - dialogue: Oh hello crab, your a long way from your environment.
+  - dialogue: I assume your down here to ask us why we're now thriving in this enviroment?
+  - dialogue: Ever since that cargo ship hit the tower, the predators have been fleeing
+      because of the oil.
+  - dialogue: this gives us the perfect conditions to eat as much kelp and seagrass
+      as we want without any fear of being hunted.
+  - dialogue: Talk to one of my buddies closer to the tower!
